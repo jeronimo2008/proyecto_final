@@ -1,0 +1,73 @@
+/* Estilos generales */
+body {
+    background-color: #f8fff8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+/* Navbar personalizada */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Cards con efecto hover */
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Badges personalizados */
+.badge {
+    font-size: 0.75rem;
+    padding: 0.5em 0.75em;
+}
+
+/* Botones personalizados */
+.btn-success {
+    background-color: #2e8b57;
+    border-color: #2e8b57;
+}
+
+.btn-success:hover {
+    background-color: #267349;
+    border-color: #267349;
+}
+
+.btn-outline-success {
+    color: #2e8b57;
+    border-color: #2e8b57;
+}
+
+.btn-outline-success:hover {
+    background-color: #2e8b57;
+    border-color: #2e8b57;
+}
+
+/* Títulos */
+h1, h2, h3, h4, h5, h6 {
+    color: #2e8b57;
+}
+
+/* Footer */
+footer {
+    margin-top: auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .card-img-top {
+        height: 180px !important;
+    }
+    
+    .display-5 {
+        font-size: 2rem;
+    }
+}
